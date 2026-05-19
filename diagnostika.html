@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Экспресс-диагностика знаний</title>
+  <!-- Подключаем общий стиль для фона и шрифтов -->
+  <link rel="stylesheet" href="st.css">
+  <style>
+    /* Стили, дублирующие страницы классов для единообразия */
+    header { background: rgba(2, 100, 194, 0.95); color: white; padding: 30px 20px; text-align: center; }
+    header h1 { margin: 0 0 10px; font-size: 28px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+    header p { margin: 0; font-size: 16px; opacity: 0.95; }
+    nav { background: rgba(51, 51, 51, 0.95); padding: 15px; text-align: center; }
+    nav a { color: white; text-decoration: none; font-size: 16px; transition: color 0.3s; margin: 0 15px; }
+    nav a:hover { color: #a8d8ea; }
+    main { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    footer { background: rgba(51, 51, 51, 0.95); color: white; text-align: center; padding: 25px; margin-top: 40px; }
+
+    /* Стили для теста */
+    .quiz-box {
+      background: rgba(255, 255, 255, 0.97);
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .question { margin-bottom: 25px; border-bottom: 1px solid #eee; padding-bottom: 15px; }
+    .question h3 { margin: 0 0 10px; color: #1a4a66; font-size: 18px; }
+    .options label { display: block; margin: 6px 0; cursor: pointer; font-size: 16px; }
+    .options input { margin-right: 10px; transform: scale(1.2); }
+    
+    .btn-check {
+      background: #2c6583; color: white; border: none; padding: 14px 30px;
+      border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: 600; transition: 0.3s;
+      display: block; width: 100%; margin-top: 20px;
+    }
+    .btn-check:hover { background: #1a4a66; transform: translateY(-2px); }
+
+    #result-block {
+      display: none; /* Скрыто до прохождения теста */
+      margin-top: 30px; padding: 25px; border-radius: 10px; text-align: center;
+    }
+    .res-title { font-size: 22px; margin-bottom: 10px; font-weight: bold; }
+    .res-text { font-size: 16px; line-height: 1.5; margin-bottom: 20px; }
+    
+    .btn-cta {
+      background: #0264c2; color: white; padding: 12px 25px; border-radius: 8px;
+      text-decoration: none; font-weight: 600; display: inline-block; transition: 0.3s;
+    }
+    .btn-cta:hover { background: #01488e; }
+    .btn-reset { background: none; border: none; color: #666; cursor: pointer; text-decoration: underline; margin-top: 15px; display: block; margin-left: auto; margin-right: auto; }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>ЭКСПРЕСС-ДИАГНОСТИКА</h1>
+  <p>Проверьте свой уровень знаний за 1 минуту</p>
+</header>
+
+<nav>
+  <a href="index.html">На главную</a>
+  <a href="contacts.html">Контакты</a>
+</nav>
+
+<main>
+  <div class="quiz-box">
+    <p style="color:#555; margin-bottom: 25px;">Ответьте на 5 вопросов разной сложности. Это поможет понять, какие темы нужно подтянуть, а где вы уже уверены. </p>
+    
+    <form id="quiz-form">
+  
+      <div class="question">
+        <h3>1. Вычислите: 1/2 + 1/4</h3>
+        <div class="options">
+          <label><input type="radio" name="q1" value="0"> 1/6</label>
+          <label><input type="radio" name="q1" value="1"> 3/4</label> <!-- Правильно -->
+          <label><input type="radio" name="q1" value="0"> 2/4</label>
+        </div>
+      </div>
+
+    
+      <div class="question">
+        <h3>2. Найдите 20% от числа 50</h3>
+        <div class="options">
+          <label><input type="radio" name="q2" value="1"> 10</label> <!-- Правильно -->
+          <label><input type="radio" name="q2" value="0"> 20</label>
+          <label><input type="radio" name="q2" value="0"> 5</label>
+        </div>
+      </div>
+
+    
+      <div class="question">
+        <h3>3. Раскройте скобки: (a + b)^2</h3>
+        <div class="options">
+          <label><input type="radio" name="q3" value="0"> a^2 + b^2</label>
+          <label><input type="radio" name="q3" value="1"> a^2 + 2ab + b^2</label> <!-- Правильно -->
+          <label><input type="radio" name="q3" value="0"> 2a + 2b</label>
+        </div>
+      </div>
+
+    
+      <div class="question">
+        <h3>4. Чему равен корень из 144?</h3>
+        <div class="options">
+          <label><input type="radio" name="q4" value="0"> 14</label>
+          <label><input type="radio" name="q4" value="1"> 12</label> <!-- Правильно -->
+          <label><input type="radio" name="q4" value="0"> 72</label>
+        </div>
+      </div>
+
+  
+      <div class="question">
+        <h3>5. Решите уравнение: 2x + 3 = 11</h3>
+        <div class="options">
+          <label><input type="radio" name="q5" value="0"> 2</label>
+          <label><input type="radio" name="q5" value="0"> 7</label>
+          <label><input type="radio" name="q5" value="1"> 4</label> <!-- Правильно -->
+        </div>
+      </div>
+
+      <button type="button" class="btn-check" onclick="checkResult()">Узнать результат</button>
+    </form>
+
+    <!-- Блок результата -->
+    <div id="result-block">
+      <div class="res-title" id="res-title"></div>
+      <div class="res-text" id="res-text"></div>
+      <a href="contacts.html" class="btn-cta">Записаться на занятие</a>
+      <button class="btn-reset" onclick="location.reload()">Пройти заново</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 репетитор по математике</p>
+</footer>
+
+<script>
+  function checkResult() {
+    const form = document.getElementById('quiz-form');
+    let score = 0;
+    let answered = 0;
+
+    // Считаем правильные ответы (value="1")
+    for (let i = 1; i <= 5; i++) {
+      const selected = form.querySelector(`input[name="q${i}"]:checked`);
+      if (selected) {
+        answered++;
+        if (selected.value === "1") score++;
+      }
+    }
+
+    if (answered < 5) {
+      alert("Пожалуйста, ответьте на все 5 вопросов.");
+      return;
+    }
+
+    // Скрываем тест, показываем результат
+    form.style.display = 'none';
+    const resBlock = document.getElementById('result-block');
+    const title = document.getElementById('res-title');
+    const text = document.getElementById('res-text');
+
+    resBlock.style.display = 'block';
+
+    if (score === 5) {
+      resBlock.style.background = '#d4edda';
+      resBlock.style.color = '#155724';
+      title.textContent = "Отличный результат!";
+      text.textContent = "У вас крепкая база. Вы готовы к углубленной программе и сложным задачам.";
+    } else if (score >= 3) {
+      resBlock.style.background = '#fff3cd';
+      resBlock.style.color = '#856404';
+      title.textContent = "Хороший уровень";
+      text.textContent = "База есть, но остались небольшие пробелы. На занятиях мы их быстро закроем.";
+    } else {
+      resBlock.style.background = '#f8d7da';
+      resBlock.style.color = '#721c24';
+      title.textContent = "Нужно подтянуть базу";
+      text.textContent = "Рекомендую начать с повторения основ. Не переживайте, мы всё исправим!";
+    }
+  }
+</script>
+</body>
+</html>

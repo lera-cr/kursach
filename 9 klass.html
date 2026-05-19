@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9 класс — Подготовка к экзаменам</title>
+   <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      line-height: 1.6; 
+      color: #333; 
+      margin: 0;
+      background-image: url('zastavka.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      min-height: 100vh;
+    }
+    header { 
+      background: rgba(2, 100, 194, 0.95); 
+      color: white; 
+      padding: 30px 20px; 
+      text-align: center;
+    }
+    header h1 { margin: 0 0 10px; font-size: 28px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+    header p { margin: 0; font-size: 16px; opacity: 0.95; }
+    nav { 
+      background: rgba(51, 51, 51, 0.95); 
+      padding: 15px; 
+      text-align: center;
+    }
+    nav a { color: white; text-decoration: none; font-size: 16px; transition: color 0.3s; }
+    nav a:hover { color: #a8d8ea; }
+    
+    main { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    section { 
+      background: rgba(255, 255, 255, 0.97); 
+      padding: 35px; 
+      margin-bottom: 30px; 
+      border-radius: 12px; 
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    
+    h2 { 
+      color: #1a4a66; 
+      margin-top: 0; 
+      padding-bottom: 12px;
+      font-size: 24px;
+    }
+    h3 { color: #2c6583; margin: 0 0 15px; font-size: 20px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    
+    .columns-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      margin-top: 20px;
+    }
+    .result-item {
+      background: rgba(212, 241, 249, 0.4);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .result-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    .result-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .cta-link { 
+      display: inline-block; 
+      background: #2c6583; 
+      color: white; 
+      padding: 14px 28px; 
+      border-radius: 8px; 
+      text-decoration: none; 
+      font-weight: 600; 
+      margin-top: 15px; 
+      transition: background 0.3s, transform 0.2s;
+    }
+    .cta-link:hover { 
+      background: #1a4a66;
+      transform: translateY(-2px);
+    }
+    
+    footer { 
+      background: rgba(51, 51, 51, 0.95); 
+      color: white; 
+      text-align: center; 
+      padding: 25px; 
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .columns-container, .results-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+      section { padding: 25px; }
+      header h1 { font-size: 24px; }
+      .results-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>9 КЛАСС</h1>
+  <p>Системная подготовка к экзаменам по математике</p>
+</header>
+
+<nav>
+  <a href="index.html">На главную</a>
+</nav>
+
+<main>
+  <section>
+    <h2>Как строится подготовка</h2>
+    <p>Программа строится на поэтапной диагностике и индивидуальном планировании. На первом занятии мы определяем текущий уровень знаний, выявляем пробелы за предыдущие годы и составляем чёткий план до экзамена. Каждый урок включает теоретический разбор, решение задач разного уровня сложности и детальный анализ типичных ошибок.</p>
+  </section>
+
+  <section>
+    <h2>Темы занятий</h2>
+    <p style="margin-bottom: 25px;">Курс охватывает полный кодификатор ОГЭ. Материал подаётся системно: от базовых вычислительных навыков до заданий повышенной сложности.</p>
+    
+    <div class="columns-container">
+      <div class="column">
+        <h3>Алгебра</h3>
+        <ul>
+          <li>Квадратные уравнения и теорема Виета</li>
+          <li>Линейные и квадратные неравенства</li>
+          <li>Метод интервалов</li>
+          <li>Функции, свойства и графики</li>
+          <li>Арифметические и геометрические прогрессии</li>
+          <li>Текстовые задачи (движение, работа, проценты)</li>
+        </ul>
+      </div>
+
+      <div class="column">
+        <h3>Геометрия</h3>
+        <ul>
+          <li>Признаки равенства и подобия треугольников</li>
+          <li>Свойства окружности и касательных</li>
+          <li>Вписанные и центральные углы</li>
+          <li>Четырёхугольники: площади и свойства</li>
+          <li>Векторы на плоскости</li>
+          <li>Задачи на вычисление (вторая часть ОГЭ)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Лучшие результаты</h2>
+    <div class="results-grid">
+      <div class="result-item">
+        <img src="otz1.jpg" alt="Отзыв ученика 1">
+      </div>
+      <div class="result-item">
+        <img src="otz2.jpg" alt="Отзыв ученика 2">
+      </div>
+      <div class="result-item">
+        <img src="otz3.jpg" alt="Отзыв ученика 3">
+      </div>
+      <div class="result-item">
+        <img src="otz4.jpg" alt="Отзыв ученика 4">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Записаться на занятие</h2>
+    <p>Первое занятие проводится бесплатно. Мы обсудим ваши цели, подберём удобное расписание и сразу начнём работу над слабыми местами.</p>
+    <a href="contacts.html" class="cta-link">Связаться с репетитором</a>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 репетитор по математике</p>
+</footer>
+</body>
+</html>

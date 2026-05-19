@@ -1,0 +1,212 @@
+body {
+    background-image: url('zastavka.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333; /* Основной цвет текста */
+}
+
+header {
+    background: rgb(2, 100, 194);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+body nav {
+    text-align: center;
+    background: #333;
+    padding: 10px 0;
+}
+
+body nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+body nav ul li {
+    margin: 5px 15px;
+}
+
+body nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+body nav ul li a:hover {
+    color: #2c6583;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.welcome {
+    margin: 40px 0;
+    text-align: center;
+}
+
+/* Изменено: белый цвет текста и тень для читаемости */
+.welcome h2 {
+    color: #ffffff; 
+    font-size: 28px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #ffffff;
+    font-size: 18px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.animal-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.animal-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.animal-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.animal-card h3 {
+    color: #2c6583;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.animal-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+#visiting {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 40px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#visiting h2 {
+    color: #2c6583;
+}
+
+#visiting p {
+    color: #333;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .animal-section {
+        grid-template-columns: 1fr;
+    }
+    
+    body nav ul {
+        flex-direction: column;
+    }
+}
+
+/* Уникальный стиль для карточки "Обо мне" */
+.about-wrapper {
+  margin: 50px 0;
+  display: flex;
+  justify-content: center;
+}
+.about-card {
+  background: linear-gradient(145deg, #ffffff 0%, #f4f8fb 100%);
+  border-left: 5px solid #2c6583;
+  border-radius: 0 12px 12px 0;
+  padding: 25px 30px;
+  max-width: 650px;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+.about-card:hover {
+  transform: translateX(5px);
+}
+.about-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.about-top h3 {
+  margin: 0;
+  color: #1a4a66;
+  font-size: 24px;
+}
+.exp-badge {
+  background: #2c6583;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.about-card p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+.about-details {
+  background: rgba(44, 101, 131, 0.05);
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+.about-details summary {
+  color: #2c6583;
+  font-weight: 600;
+  outline: none;
+  user-select: none;
+}
+.about-details ul {
+  margin: 10px 0 0 20px;
+  padding: 0;
+  color: #555;
+  line-height: 1.8;
+}
